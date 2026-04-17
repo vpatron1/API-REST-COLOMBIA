@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turismo Colombia — Concentración Regional</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span>Colombia · Datos Turísticos 2024</span>
+    <span class="topbar-center">❤️ por: <strong>Valeria Patrón</strong></span>
+    <span>41 atracciones · 17 departamentos</span>
+  </div>
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="masthead-bg-text">TURISMO</div>
+    <div class="masthead-content">
+      <div class="issue-label">Análisis de concentración regional · API Turismo Colombia</div>
+      <h1>¿Dónde se<br>concentra el<br><em>turismo?</em></h1>
+      <p class="masthead-desc">Un análisis de los 41 sitios turísticos registrados en Colombia, distribuidos entre 17 departamentos y 29 municipios.</p>
+    </div>
+    <div class="masthead-right">
+      <div class="masthead-stat">
+        <span class="ms-num">41</span>
+        <span class="ms-label">Atracciones</span>
+      </div>
+      <div class="masthead-divider"></div>
+      <div class="masthead-stat">
+        <span class="ms-num">17</span>
+        <span class="ms-label">Departamentos</span>
+      </div>
+      <div class="masthead-divider"></div>
+      <div class="masthead-stat">
+        <span class="ms-num">29</span>
+        <span class="ms-label">Municipios</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STATS DECK -->
+  <div class="deck">
+    <div class="stat-block">
+      <div class="stat-icon">🏆</div>
+      <div class="n">7<span>sitios</span></div>
+      <div class="desc">Antioquia lidera el ranking nacional</div>
+    </div>
+    <div class="divider-v"></div>
+    <div class="stat-block">
+      <div class="stat-icon">📍</div>
+      <div class="n">3<span>regiones</span></div>
+      <div class="desc">concentran el 54% del total de atracciones</div>
+    </div>
+    <div class="divider-v"></div>
+    <div class="stat-block">
+      <div class="stat-icon">⚠️</div>
+      <div class="n">8<span>depts</span></div>
+      <div class="desc">tienen solo 1 atracción registrada</div>
+    </div>
+    <div class="divider-v"></div>
+    <div class="stat-block">
+      <div class="stat-icon">🌿</div>
+      <div class="n">2.4<span>x</span></div>
+      <div class="desc">más turismo natural que histórico</div>
+    </div>
+  </div>
+
+  <!-- SECCIÓN 1: BUBBLE + RANKING -->
+  <section class="section">
+    <div class="section-header">
+      <div class="section-tag">01</div>
+      <div>
+        <h2>Concentración por departamento</h2>
+        <p class="section-sub">Volumen de atracciones vs. diversidad temática por departamento</p>
+      </div>
+    </div>
+    <div class="grid-bubble">
+      <div class="chart-panel">
+        <p class="chart-note">Cada círculo es un departamento. Tamaño = cantidad de atracciones · Eje Y = latitud (norte↑ sur↓) · Eje X = diversidad de categorías</p>
+        <div id="chartBubble"></div>
+      </div>
+      <div class="ranking-panel">
+        <div class="ranking-title">Ranking completo</div>
+        <div id="rankingList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: REGIONES + CATEGORÍAS -->
+  <section class="section section-alt">
+    <div class="section-header">
+      <div class="section-tag">02</div>
+      <div>
+        <h2>Distribución regional y temática</h2>
+        <p class="section-sub">¿En qué regiones naturales se concentra el turismo y qué tipo predomina?</p>
+      </div>
+    </div>
+    <div class="grid-bottom">
+
+      <div class="chart-card">
+        <div class="card-label">Por gran región natural</div>
+        <h3>Peso relativo de cada zona</h3>
+        <p class="card-sub">Proporción de atracciones según región geográfica</p>
+        <div id="chartTreemap"></div>
+      </div>
+
+      <div class="chart-card">
+        <div class="card-label">Por categoría temática</div>
+        <h3>¿Qué tipo de turismo domina?</h3>
+        <p class="card-sub">Conteo de atracciones por tipo</p>
+        <div id="chartCat"></div>
+      </div>
+
+      <div class="chart-card chart-card-wide">
+        <div class="card-label">Comparativa departamentos</div>
+        <h3>Top departamentos — atracciones por volumen</h3>
+        <p class="card-sub">Solo departamentos con 2 o más registros</p>
+        <div id="chartBars"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <div class="quote-band">
+    <div class="quote-inner">
+      <div class="quote-mark">"</div>
+      <blockquote>La Costa Caribe concentra el 24% de las atracciones, pero el Eje Cafetero ofrece la mayor densidad turística relativa a su extensión territorial.</blockquote>
+      <cite>Análisis · API Turismo Colombia 2024</cite>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-left">
+      <span class="footer-brand">TURISMO CO</span>
+      <span>Análisis de concentración regional · 2024</span>
+    </div>
+    <div class="footer-credit">
+      Hecho con ❤️ por <strong>Valeria Patrón</strong>
+    </div>
+    <div class="footer-right">
+      <span>Fuente: API Turismo Colombia</span>
+      <span>Plotly.js · 41 registros</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/plotly.js/2.26.0/plotly.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
